@@ -1,6 +1,6 @@
 # shahid-site
 
-Personal site for Shahid Arifuddin: civil engineer, carbon-fibre structural repair, and the open research mapped on [the Dock](https://dock.askaconsult.com/).
+Personal site for Shahid Arifuddin: civil engineer, carbon-fibre structural repair, and his own open research, published on [the Dock](https://dock.askaconsult.com/).
 
 Plain static HTML, CSS and JavaScript. There is no build step and no framework, so it can be served as-is by GitHub Pages or any static host.
 
