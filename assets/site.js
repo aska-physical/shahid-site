@@ -200,21 +200,4 @@
 
   const figObserver = new ResizeObserver(() => draw());
   figObserver.observe(box);
-
-  /* ---------- project filters ---------- */
-  const filterBtns = document.querySelectorAll(".filters button");
-  const rows = document.querySelectorAll("#projects > li");
-  filterBtns.forEach(b => b.addEventListener("click", () => {
-    filterBtns.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-    const f = b.dataset.f;
-    rows.forEach(li => { li.hidden = f !== "all" && li.dataset.t !== f; });
-  }));
-
-  /* ---------- proof ladder: count projects on each rung ---------- */
-  document.querySelectorAll("#ladder > li").forEach(li => {
-    const n = [...rows].filter(r => r.dataset.rung === li.dataset.rung).length;
-    li.querySelector("em").textContent = n;
-    li.querySelector("em").setAttribute("aria-label", `${n} project${n === 1 ? "" : "s"}`);
-    if (!n) li.classList.add("zero");
-  });
 }
