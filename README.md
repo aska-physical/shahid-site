@@ -7,24 +7,30 @@ Plain static HTML, CSS and JavaScript. There is no build step and no framework, 
 ```
 index.html        the whole page
 assets/site.css   styles (light and dark follow the visitor's system setting)
-assets/site.js    the live hanging-chain / arch figure, project filters, proof-ladder counts
+assets/site.js    the live hanging-chain / arch figure
 favicon.svg       the arch mark
+CNAME             www.shahid.askaconsult.com
 ```
 
 ## Sections
 
-1. **Hero.** "Shape follows the load", with a live drawing of Hooke's hanging chain and the arch it becomes when flipped. Drag a weight, tap it to make it heavier, or change the rise; the thrust, reactions and arch force update from simple statics (shape = bending-moment diagram ÷ horizontal thrust).
-2. **Journey.** Career timeline and headline figures from the resume.
-3. **Research.** The ten `aska-physical` projects, with a headline figure, the Dock's proof level and links to each Dock page and repo. Filterable by theme.
-4. **Method.** Software proposes, rigs verify, engineers sign; the proof ladder, with counts derived from the project list.
-5. **On the bench.** The open tests that would move each project up the ladder.
-6. **Contact** and footer.
+The page is written in Shahid's own voice, in the spirit of [ahraz.askaconsult.com](https://ahraz.askaconsult.com/).
+
+1. **Hello.** "Shape follows the load", a short first-person introduction and an at-a-glance card.
+2. **01 / The idea.** A live drawing of Hooke's hanging chain and the arch it becomes when flipped. Drag a weight, tap it to make it heavier, or change the rise; the thrust, reactions and arch force update from simple statics (shape = bending-moment diagram ÷ horizontal thrust).
+3. **02 / What I work by.** Five working beliefs.
+4. **The room behind the work.** ASKA as a family firm: ASKA Physical (sourcing, consulting, open industry research) beside Ahraz's ASKA Digital.
+5. **03 / The road so far.** Places along the way, headline figures and the career timeline.
+6. **04 / Things I'm building.** Four featured research projects and the other six, linked to the Dock.
+7. **05 / Now.** A dated snapshot of where attention is.
+8. **Contact** and footer.
 
 ## Keeping it current
 
-- Project figures and proof levels mirror the Dock's plugin files (`*-dock.js` in `aska-physical/dock`). When a project moves up a rung, change its `data-rung` attribute in `index.html`; the meter and the ladder counts update themselves.
+- Update the **Now** section and its date (`05 / Now · Month Year`) whenever priorities shift.
+- Project figures mirror the Dock's plugin files (`*-dock.js` in `aska-physical/dock`). When a project's status changes, update its tag (for example `Floors · Lab-tested`) in `index.html`.
 - To preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
 
 ## Publishing
 
-To serve it at a subdomain like the other ASKA sites (for example `shahid.askaconsult.com`), enable GitHub Pages on `main`, add a `CNAME` file containing the domain, and point a DNS CNAME record at `aska-physical.github.io`.
+Served by GitHub Pages from `main` at www.shahid.askaconsult.com (see `CNAME`).
